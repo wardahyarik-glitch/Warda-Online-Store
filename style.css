@@ -1,0 +1,22 @@
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+h1{
+    background-color: rgba(153, 205, 50, 0.525);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-align: center;
+}
+td{
+    text-align: center;
+     padding-left: 75px;
+     padding-right: 75px;
+}
+.img{
+    padding-top: 0;
+    padding-bottom: 0;
+}
